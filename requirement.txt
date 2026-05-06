@@ -1,4 +1,8 @@
 fastapi
 uvicorn
 pdfplumber
+python-multipartfastapi
+uvicorn
+pdfplumber
 python-multipart
+groq
